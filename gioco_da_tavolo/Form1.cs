@@ -51,7 +51,7 @@ namespace gioco_da_tavolo
                     if (x + passo <= limiteDestro)
                         x += passo;
                     else
-                        x = limiteDestro; // Si ferma al bordo destro
+                        x = limiteDestro; 
 
                     pedina.Location = new Point(x, y);
                     break;
@@ -61,7 +61,7 @@ namespace gioco_da_tavolo
                     if (x + passo <= limiteDestro)
                         x += passo;
                     else
-                        x = limiteDestro; // Si ferma al bordo destro
+                        x = limiteDestro;
 
                     pedina.Location = new Point(x, y);
                     break;
@@ -71,7 +71,7 @@ namespace gioco_da_tavolo
                     if (x + passo <= limiteDestro)
                         x += passo;
                     else
-                        x = limiteDestro; // Si ferma al bordo destro
+                        x = limiteDestro;
 
                     pedina.Location = new Point(x, y);
                     break;
@@ -81,7 +81,7 @@ namespace gioco_da_tavolo
                     if (x + passo <= limiteDestro)
                         x += passo;
                     else
-                        x = limiteDestro; // Si ferma al bordo destro
+                        x = limiteDestro; 
 
                     pedina.Location = new Point(x, y);
                     break;
@@ -91,7 +91,7 @@ namespace gioco_da_tavolo
                     if (x + passo <= limiteDestro)
                         x += passo;
                     else
-                        x = limiteDestro; // Si ferma al bordo destro
+                        x = limiteDestro; 
 
                     pedina.Location = new Point(x, y);
                     break;
@@ -101,8 +101,7 @@ namespace gioco_da_tavolo
                     if (x + passo <= limiteDestro)
                         x += passo;
                     else
-                        x = limiteDestro; // Si ferma al bordo destro
-
+                        x = limiteDestro;
                     pedina.Location = new Point(x, y);
                     break;
             }
